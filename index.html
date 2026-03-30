@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NASA Space Explorer – Astronomy Picture of the Day</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ── Header ─────────────────────────────────────────── -->
+    <header>
+      <!-- NASA logo -->
+      <img id="nasa-logo" src="nasa-logo.svg" alt="NASA" />
+      <h1>Space Explorer&nbsp;— Astronomy Picture of the Day</h1>
+    </header>
+
+    <!-- ── Main ───────────────────────────────────────────── -->
+    <main>
+
+      <!-- Did You Know? -->
+      <section id="fact-section" aria-label="Did You Know?">
+        <h2>🌌 Did You Know?</h2>
+        <p id="fact-text">Loading a space fact…</p>
+      </section>
+
+      <!-- Controls -->
+      <section id="controls" aria-label="Date range selector">
+        <div class="control-group">
+          <label for="start-date">Start Date</label>
+          <input
+            type="date"
+            id="start-date"
+            name="start-date"
+            aria-label="Start date"
+          />
+        </div>
+        <div class="control-group">
+          <label for="end-date">End Date</label>
+          <input
+            type="date"
+            id="end-date"
+            name="end-date"
+            aria-label="End date"
+          />
+        </div>
+        <button id="fetch-btn" type="button">🚀 Get Space Images</button>
+      </section>
+
+      <!-- Status / Loading -->
+      <p id="status-message" role="status" aria-live="polite"></p>
+
+      <!-- Gallery placeholder -->
+      <section
+        id="gallery"
+        aria-label="APOD gallery"
+      >
+        <!-- Gallery items are injected here by script.js -->
+      </section>
+
+    </main>
+
+    <!-- ── Modal ──────────────────────────────────────────── -->
+    <div id="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div id="modal">
+        <button id="modal-close" aria-label="Close modal">✕</button>
+        <img id="modal-image" src="" alt="" />
+        <iframe
+          id="modal-video"
+          src=""
+          title="NASA APOD Video"
+          allowfullscreen
+          style="display:none"
+        ></iframe>
+        <div id="modal-body">
+          <h2 id="modal-title"></h2>
+          <p id="modal-date"></p>
+          <p id="modal-explanation"></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Footer ─────────────────────────────────────────── -->
+    <footer>
+      Data provided by <a href="https://api.nasa.gov/" target="_blank" rel="noopener noreferrer">NASA APOD API</a>.
+      Images &amp; content courtesy of NASA.
+    </footer>
+
+    <!-- Scripts -->
+    <script src="dateRange.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

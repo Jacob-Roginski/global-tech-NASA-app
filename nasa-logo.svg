@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="NASA logo">
+  <!-- Blue circle background -->
+  <circle cx="100" cy="100" r="98" fill="#0B3D91" stroke="white" stroke-width="4"/>
+  <!-- Red chevron sweep -->
+  <path d="M10,120 Q100,40 190,120" fill="none" stroke="#FC3D21" stroke-width="14" stroke-linecap="round"/>
+  <!-- NASA wordmark -->
+  <text x="100" y="115" text-anchor="middle" font-family="Arial Black, Arial, sans-serif"
+        font-size="48" font-weight="900" fill="white" letter-spacing="4">NASA</text>
+  <!-- Star dot -->
+  <circle cx="100" cy="60" r="5" fill="white"/>
+</svg>
